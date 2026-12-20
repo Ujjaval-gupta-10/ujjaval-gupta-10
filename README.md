@@ -1,25 +1,32 @@
-<h1 align="center">Hi there, I'm Ujjaval Gupta! 👋</h1>
-<h3 align="center">First-Year B.Tech CSE in  AI & ML Student</h3>
+<h1 align="center">Hi, I'm Ujjaval Gupta</h1>
+<h3 align="center">2nd-Year B.Tech CSE (AI &amp; ML) Student · VIT Bhopal</h3>
 
 ---
 
-### 👨‍💻 About Me
-I am a first-year Computer Science Engineering student in AI & ML with a strong passion for technology and problem-solving. My goal over the next four years is to master complex algorithms and data structures, dive deep into the world of Artificial Intelligence, and build software that addresses real-world challenges. 
+### About Me
+I'm a 2nd-year Computer Science & Engineering (AI & ML) student focused on turning core fundamentals—Python, SQL, algorithms, and ML—into practical, working software. I believe in learning by shipping real projects from problem statement to deployment.
 
-I began my core programming journey recently with Python and believe in learning by doing. When I am not debugging code or studying multivariable calculus and circuit analysis, you can usually find me practicing my badminton smash or out taking nature photos. 
+When I'm not coding or debugging, you'll usually find me practicing my badminton smash or out taking nature photos.
 
-### 🚀 What I'm Building
-I am actively applying my Computer Science fundamentals to personal projects:
-* **💰 Digital ghost** "I built Digital Ghost in response to the growing "Algorithmic Tracking" movement.** My mission is to give you a powerful tool to "Ghost" yourself before hitting "Upload.".
-* **🎓 Indian Railway Reservation System:** This is a small project I made as part of my learning process to understand how booking systems work in real life. I wanted to build something simple, practical, and easy to run, without using any heavy frameworks or complicated code. Everything is written in plain Python with a small SQLite database that gets created automatically..”
-### 🛠️ Skills & Learning
-* **Languages:** Python, SQL
-* **Core Concepts:** Algorithms, Data Structures, Object-Oriented Programming
-* **Certifications:** SQL and Relational Database 101
+### Featured Projects
+- **[RailYatra Split](https://github.com/Ujjaval-gupta-10/railyatra-split)** — Indian Railways 2-leg break-journey route finder (`A → B → C`) over **8,990 stations, 5,208 trains, and 417,080 stops** (DataMeet). Includes geographic corridor pruning, buffer-risk scoring, an India-only Survey-of-India GeoJSON map, a schedule/GPS train tracker, manual Tatkal checklist, non-root Docker deploy on Render, and pytest CI via GitHub Actions.
+  **[Live Demo](https://railyatra-split.onrender.com)** · **[Open in Colab](https://colab.research.google.com/github/Ujjaval-gupta-10/railyatra-split/blob/main/notebooks/railyatra_demo.ipynb)**
+- **[V-RESOLVE](https://github.com/Ujjaval-gupta-10/V-RESOLVE)** — Full-stack hostel grievance redressal & SLA management platform (HTML/CSS/JS, PHP 8 REST API, MySQL/MariaDB, automated SMS alerts). Students lodge and rate complaints across 7 categories while wardens track SLA compliance and analytics.
+- **[AI Growth Tracker](https://github.com/Ujjaval-gupta-10/AI-growth-Tracker)** — Python CLI habit tracker that logs daily routines into CSV, computes a `0–100` growth score, and trains a `scikit-learn` Linear Regression model (`R²`, `MAE`) to predict productivity.
+- **[Digital Ghost](https://github.com/Ujjaval-gupta-10/Digital-Ghost)** — Python photo-privacy tool that strips EXIF metadata (GPS, device info, timestamps) and optionally spoofs coordinates to Null Island (`0.0, 0.0`) before upload without altering the original file.
+- **[Indian Railway Reservation System](https://github.com/Ujjaval-gupta-10/Indian-Railway-Reservation-System)** — Earlier plain-Python + SQLite3 console booking system (view trains, book/cancel tickets, auto-update seats) built to learn reservation workflows—later evolved into *RailYatra Split*.
 
-### 📫 Let's Connect
-I am always open to collaborating on open-source projects, discussing AI, or just chatting about tech!
-* **LinkedIn:** [www.linkedin.com/in/ujjaval-sigmatic] 
+### Skills & Certifications
+- **Languages:** Python, JavaScript, SQL, PHP, HTML, CSS
+- **Backend & ML:** FastAPI, SQLAlchemy, scikit-learn, pytest
+- **Databases:** SQLite, MySQL / MariaDB
+- **Tools & Deployment:** Git, GitHub Actions (CI), Docker, Render, Leaflet (GeoJSON)
+- **Core Concepts:** Data Structures, Algorithms, Object-Oriented Programming
+- **Certifications:** SQL and Relational Database 101
+
+### Let's Connect
+Always open to collaborating on open-source projects, discussing AI & ML, or chatting about tech!
+- **LinkedIn:** [linkedin.com/in/ujjaval-sigmatic](https://www.linkedin.com/in/ujjaval-sigmatic)
 
 ---
-<p align="center"> <i>"Striving for right understanding in both code and life."</i> </p>
+<p align="center"><i>"Striving for right understanding in both code and life."</i></p>
